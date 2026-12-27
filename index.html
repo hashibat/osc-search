@@ -1,12 +1,12 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OSC試合結果検索</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
-<style>body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;margin:0;background:#f6f7f6;color:#17201a}header{background:#14532d;color:#fff;padding:18px 16px}h1{margin:0;font-size:22px}main{max-width:860px;margin:auto;padding:14px}.card{background:#fff;border:1px solid #dde3dd;border-radius:12px;padding:14px;margin:12px 0}input{font-size:17px;padding:11px;width:70%;box-sizing:border-box;border:1px solid #bbb;border-radius:8px}button{font-size:16px;padding:11px 16px;border:0;border-radius:8px;background:#15803d;color:#fff;cursor:pointer}.chip{display:inline-block;margin:4px;padding:6px 10px;border:1px solid #15803d;color:#14532d;border-radius:999px;background:#ecfdf5;cursor:pointer}.filt button{background:#e5e7eb;color:#111;margin:3px;padding:7px 12px}.filt button.on{background:#15803d;color:#fff}.match{padding:10px 4px;border-bottom:1px solid #eee}.match.osc{background:#f0fdf4;border-left:4px solid #16a34a;padding-left:8px}.score{font-weight:800;font-size:18px;white-space:nowrap}.win{font-weight:800}.oscname{color:#15803d;font-weight:800}.meta{color:#666;font-size:13px}.meta a{color:#2563eb}.stats{display:flex;gap:14px;flex-wrap:wrap;font-size:15px}.stats b{font-size:20px}small{color:#666}</style></head>
+<title>OSC試合結果検索</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#14532d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="OSC試合結果">
+<style>body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;margin:0;background:#f6f7f6;color:#17201a}header{background:#14532d;color:#fff;padding:18px 16px}h1{margin:0;font-size:22px}main{max-width:860px;margin:auto;padding:14px}.card{background:#fff;border:1px solid #dde3dd;border-radius:12px;padding:14px;margin:12px 0}input{font-size:17px;padding:11px;width:70%;box-sizing:border-box;border:1px solid #bbb;border-radius:8px}button{font-size:16px;padding:11px 16px;border:0;border-radius:8px;background:#15803d;color:#fff;cursor:pointer}.chip{display:inline-block;margin:4px;padding:6px 10px;border:1px solid #15803d;color:#14532d;border-radius:999px;background:#ecfdf5;cursor:pointer}.filt button{background:#e5e7eb;color:#111;margin:3px;padding:7px 12px}.filt button.on{background:#15803d;color:#fff}.match{padding:10px 4px;border-bottom:1px solid #eee}.match.osc{background:#f0fdf4;border-left:4px solid #16a34a;padding-left:8px}.score{font-weight:800;font-size:18px;white-space:nowrap}.win{font-weight:800}.oscname{color:#15803d;font-weight:800}.meta{color:#666;font-size:13px}.meta a{color:#2563eb}.stats{display:flex;gap:14px;flex-wrap:wrap;font-size:15px}.stats b{font-size:20px}small{color:#666}#install{position:fixed;left:12px;right:12px;bottom:12px;max-width:836px;margin:auto;background:#14532d;color:#fff;border-radius:12px;padding:14px;box-shadow:0 4px 20px rgba(0,0,0,.3);z-index:10;display:none}#install p{margin:0 0 10px;line-height:1.5}#install button{background:#fff;color:#14532d;font-weight:700;margin-right:8px}#install .close{background:transparent;color:#fff;border:1px solid #fff;font-weight:400}</style></head>
 <body><header><h1>OSC試合結果検索</h1><div>2026年度5年生の年代（U8〜U11）</div></header><main>
 <div class="card"><p>チーム名の一部でOK。全角/半角・カタカナ/ひらがな・「・」「.」の違いは無視して検索します。候補を選ばずに検索すると候補すべての結果を表示します。</p>
 <input id="q" value="大曽根SC" placeholder="チーム名"> <button id="go">検索</button><div id="cands"></div>
 <div class="filt" id="cats"></div><div class="filt"><select id="tour"><option value="">すべての大会</option></select></div>
 <small id="updated"></small></div>
-<div id="out"></div></main>
+<div id="out"></div></main><div id="install" role="dialog" aria-label="ホーム画面への追加案内"></div>
 <script>
 let DATA=null,cat='',tour='';
 const $=id=>document.getElementById(id);
@@ -49,4 +49,27 @@ fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;$('updated').
  $('go').onclick=render;$('q').oninput=showCands;$('q').onkeydown=e=>{if(e.key==='Enter')render()};
  showCands();render();
 }).catch(e=>{$('out').innerHTML='<div class="card">データを読み込めませんでした。</div>'});
-</script></body></html>
+</script><script>
+(function(){
+ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+ var KEY='osc-install-dismissed-at',DAYS=30;
+ var standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+ if(standalone)return;
+ try{var t=+localStorage.getItem(KEY);if(t&&Date.now()-t<DAYS*864e5)return;}catch(e){}
+ var box=document.getElementById('install'),deferred=null;
+ function dismiss(){box.style.display='none';try{localStorage.setItem(KEY,String(Date.now()));}catch(e){}}
+ function show(html){box.innerHTML=html;box.style.display='block';
+   var c=document.getElementById('install-close');if(c)c.onclick=dismiss;
+   var b=document.getElementById('install-btn');if(b)b.onclick=function(){if(!deferred)return;deferred.prompt();deferred.userChoice.then(function(){deferred=null;dismiss();});};}
+ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;
+   show('<p>ホーム画面に追加すると、次からアイコンを押すだけで開けます。</p><button id="install-btn">ホーム画面に追加</button><button class="close" id="install-close">閉じる</button>');});
+ window.addEventListener('appinstalled',function(){box.style.display='none';});
+ var ua=navigator.userAgent;
+ var isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ var isSafari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS/.test(ua);
+ if(isIOS&&isSafari){
+   show('<p>ホーム画面に追加するには、下の共有ボタン（□に↑）を押して「ホーム画面に追加」を選んでください。</p><button class="close" id="install-close">閉じる</button>');
+ }
+})();
+</script>
+</body></html>

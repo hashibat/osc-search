@@ -1,4 +1,4 @@
-const CACHE = "u10-search-4f0b9791b9";
+const CACHE = "osc-search-v2";
 const ASSETS = ["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-maskable-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -8,16 +8,17 @@ self.addEventListener("activate", e => {
 });
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
-  // 画面は通信できれば常に最新を取得し、保存済みはオフライン時のみ使う
-  if (e.request.mode === "navigate") {
+  const url = new URL(e.request.url);
+  // 画面とデータは通信できれば常に最新を取得し、保存済みはオフライン時のみ使う
+  if (e.request.mode === "navigate" || url.pathname.endsWith("/data.json") || url.pathname.endsWith("/index.html")) {
     e.respondWith(
-      fetch("./index.html", {cache: "no-cache"}).then(resp => {
+      fetch(e.request, {cache: "no-cache"}).then(resp => {
         if (resp.ok) {
           const copy = resp.clone();
-          caches.open(CACHE).then(c => c.put("./index.html", copy));
+          caches.open(CACHE).then(c => c.put(e.request.mode === "navigate" ? "./index.html" : e.request, copy));
         }
         return resp;
-      }).catch(() => caches.match("./index.html"))
+      }).catch(() => caches.match(e.request.mode === "navigate" ? "./index.html" : e.request))
     );
     return;
   }
