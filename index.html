@@ -21,7 +21,7 @@ function matchHTML(m){const osc=isOSC(m.homeTeam)||isOSC(m.awayTeam);const playe
  const name=(t,s,o)=>`<span class="${isOSC(t)?'oscname':''} ${played&&s>o?'win':''}">${esc(t)}</span>`;
  const mid=played?`<span class="score">${m.homeScore} - ${m.awayScore}</span>${m.pkHome!=null?` <small>(PK ${m.pkHome}-${m.pkAway})</small>`:''}`:'<span class="score">vs</span>';
  return `<div class="match ${osc?'osc':''}"><div>${name(m.homeTeam,m.homeScore,m.awayScore)} ${mid} ${name(m.awayTeam,m.awayScore,m.homeScore)}</div>
- <div class="meta">${esc(m.matchDate||'日程未定')}｜${esc(m.category)}｜${esc(m.tournament)}${m.round?'｜'+esc(m.round):''}${m.venue?'｜'+esc(m.venue):''} ${m.sourceUrl?`｜<a href="${esc(m.sourceUrl)}" target="_blank" rel="noopener">${esc(m.sourceName||'出典')}</a>`:''}</div></div>`}
+ <div class="meta">${esc(m.matchDate||'日程未定')}｜${esc(m.category)}｜${esc(m.tournament)}${m.round?'｜'+esc(m.round):''}${m.venue?'｜'+esc(m.venue):''} ${m.sourceUrl?`｜<a href="${esc(m.sourceUrl)}" target="_blank" rel="noopener">${esc((m.sourceName||'出典').replace('大曽根スポーツクラブ公式','OSC公式'))}</a>`:''}</div></div>`}
 function render(){
  const q=$('q').value.trim();let cand=candidates(q);
  // exact match narrows to one
