@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T04:38:55.620Z",
+ "updatedAt": "2026-12-28T00:18:16.069Z",
  "matches": [
   {
    "awayScore": 2,
@@ -859,6 +859,26 @@
    "sourceUrl": "https://osonesc.sub.jp/website/osonesc03/osonesc03.html",
    "status": "played",
    "tournament": "FC MSN招待杯",
+   "venue": ""
+  },
+  {
+   "awayScore": 0,
+   "awayTeam": "SCH.FC",
+   "category": "U10",
+   "grade": 4,
+   "homeScore": 1,
+   "homeTeam": "FCパーシモン",
+   "id": 963,
+   "matchDate": "2026-02-01",
+   "origin": "web",
+   "pkAway": null,
+   "pkHome": null,
+   "round": "中央大会1回戦",
+   "seasonYear": 2025,
+   "sourceName": "タウンニュース",
+   "sourceUrl": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-831278?redirect=1",
+   "status": "played",
+   "tournament": "第52回 神奈川県少年少女サッカー選手権大会",
    "venue": ""
   },
   {
@@ -2213,13 +2233,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 0,
@@ -2233,13 +2253,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 1,
@@ -2253,13 +2273,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 2,
@@ -2273,13 +2293,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 1,
@@ -2293,13 +2313,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 2,
@@ -2333,13 +2353,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 4,
@@ -2353,13 +2373,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 4,
@@ -2373,13 +2393,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 2,
@@ -2413,13 +2433,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 2,
@@ -2433,13 +2453,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 1,
@@ -2453,13 +2473,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 1,
@@ -2473,13 +2493,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 0,
@@ -2493,13 +2513,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 0,
@@ -2513,13 +2533,13 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "1部 決勝トーナメント",
+   "round": "決勝トーナメント",
    "seasonYear": 2025,
    "sourceName": "横浜サッカー協会",
    "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/57ykc-U10-1T-1116.pdf",
    "status": "played",
    "tournament": "第57回 横浜国際チビッ子サッカー大会",
-   "venue": "しんよこFPグランド"
+   "venue": "しんよこFP"
   },
   {
    "awayScore": 0,
@@ -8475,7 +8495,7 @@
    "pkHome": null,
    "round": "最終節",
    "seasonYear": 2024,
-   "sourceName": "港北フットボールクラブ（footballnavi）",
+   "sourceName": "footballnavi 港北FC",
    "sourceUrl": "https://www.footballnavi.jp/kohokufc/_data/page/p_1722071956.pdf",
    "status": "played",
    "tournament": "港北区交流戦",
@@ -8515,7 +8535,7 @@
    "pkHome": null,
    "round": "第3節",
    "seasonYear": 2024,
-   "sourceName": "港北フットボールクラブ（footballnavi）",
+   "sourceName": "footballnavi 港北FC",
    "sourceUrl": "https://www.footballnavi.jp/kohokufc/_data/page/p_1722071956.pdf",
    "status": "played",
    "tournament": "港北区交流戦",
@@ -8633,9 +8653,9 @@
    "origin": "web",
    "pkAway": null,
    "pkHome": null,
-   "round": "",
+   "round": "春期港北区U9リーグ",
    "seasonYear": 2024,
-   "sourceName": "港北フットボールクラブ（footballnavi）",
+   "sourceName": "footballnavi 港北FC",
    "sourceUrl": "https://www.footballnavi.jp/kohokufc/_data/page/p_1722071956.pdf",
    "status": "played",
    "tournament": "港北区交流戦",
@@ -11876,7 +11896,7 @@
    "round": "1回戦",
    "seasonYear": 2026,
    "sourceName": "横浜サッカー協会",
-   "sourceUrl": "https://yokohama-fa.or.jp/u12/match-results/52yss.htm",
+   "sourceUrl": "https://yokohama-fa.or.jp/u12/archives/1485",
    "status": "scheduled",
    "tournament": "第52回 横浜少年サッカー大会〈市長杯〉",
    "venue": "しんよこフットボールパーク・横浜スタジアム他"
@@ -11955,7 +11975,7 @@
    "pkHome": null,
    "round": "準決勝",
    "seasonYear": 2026,
-   "sourceName": "Yahoo! JAPAN（タウンニュース）",
+   "sourceName": "タウンニュース（Yahoo! JAPAN）",
    "sourceUrl": "https://article.yahoo.co.jp/detail/bcb75dfef8f57ced3b19a71ba9686e650604d235",
    "status": "played",
    "tournament": "タカナシカップ（第23回横浜市18区代表U-11サッカー大会）",
@@ -11975,7 +11995,7 @@
    "pkHome": null,
    "round": "決勝",
    "seasonYear": 2026,
-   "sourceName": "Yahoo! JAPAN（タウンニュース）",
+   "sourceName": "タウンニュース（Yahoo! JAPAN）",
    "sourceUrl": "https://article.yahoo.co.jp/detail/bcb75dfef8f57ced3b19a71ba9686e650604d235",
    "status": "played",
    "tournament": "タカナシカップ（第23回横浜市18区代表U-11サッカー大会）",
@@ -12788,6 +12808,10 @@
    "played": 2
   },
   {
+   "name": "SCH.FC",
+   "played": 2
+  },
+  {
    "name": "あざみ野FC",
    "played": 2
   },
@@ -12888,6 +12912,10 @@
    "played": 1
   },
   {
+   "name": "FCパーシモン",
+   "played": 1
+  },
+  {
    "name": "FC希望ヶ丘L",
    "played": 1
   },
@@ -12925,10 +12953,6 @@
   },
   {
    "name": "PHOENIXS",
-   "played": 1
-  },
-  {
-   "name": "SCH.FC",
    "played": 1
   },
   {
@@ -13305,8 +13329,8 @@
   "西湘二宮フレンドリーカップ",
   "Ocean's League",
   "FC MSN招待杯",
-  "JFAフェスティバル",
   "第52回 神奈川県少年少女サッカー選手権大会",
+  "JFAフェスティバル",
   "TAMAGAWA CUP",
   "港北区大会",
   "第57回 横浜国際チビッ子サッカー大会",
